@@ -1,0 +1,6 @@
+{
+  "name": "UniBridge - UTeM Student Advisor",
+  "description": "An expert AI student advisor for UTeM students, providing info on PTPTN, JPA, and FTMK academic guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chatbot", "Academic Handbook", "Scholarship Info"]
+}
